@@ -1,4 +1,16 @@
-# :construction: README em construção ! :construction:
+# talker-manager
+
+API em Express para cadastro de palestrantes com rotas de login e gerenciamento.
+
+## Por onde começar
+
+- [src/routes/talkerRouter.js](./src/routes/talkerRouter.js)
+- [src/routes/loginRouter.js](./src/routes/loginRouter.js)
+
+## Sugestão de validação
+
+Documentar as respostas para um cadastro válido e uma data inválida.
+
 <!-- Olá, Tryber!
 Esse é apenas um arquivo inicial para o README do seu projeto.
 É essencial que você preencha esse documento por conta própria, ok?
